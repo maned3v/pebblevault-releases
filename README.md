@@ -99,7 +99,8 @@ and reminders go on. Quit it from the notification-area menu on Windows, or with
 - **macOS:** drag PebbleVault from Applications to the Trash (or `brew uninstall --cask pebblevault`). To remove your
   library too, delete `~/Library/Application Support/PebbleVault` (Homebrew: `brew uninstall --zap --cask pebblevault`).
 
-Data synced to Google Drive stays in your Drive until you remove it from the app's settings on another device.
+Data synced to Google Drive stays in PebbleVault's hidden app folder on your Drive. To delete it, open Google Drive on
+the web → Settings → **Manage apps** → PebbleVault → **Options** → **Delete hidden app data**.
 
 ## Verify a download
 
